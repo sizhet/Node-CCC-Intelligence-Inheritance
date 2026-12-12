@@ -214,6 +214,11 @@ Engineers can contribute executable fixtures, researchers can propose competing 
 
 Use [CITATION.cff](CITATION.cff) for citation metadata and [CHANGELOG](CHANGELOG.md) for version history. Consult [LICENSE](LICENSE) for the actual reuse terms. A DOI should be added only after the archive identifier is issued. The intended repository name is `Node-CCC-Intelligence-Inheritance`.
 
+## DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
 ---
 
 > The value of intelligence lies not only in what it knows, but also in what other intelligence can inherit from it, and what new intelligence can grow from that inheritance.
