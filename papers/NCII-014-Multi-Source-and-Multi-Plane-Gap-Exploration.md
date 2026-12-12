@@ -120,7 +120,7 @@ A proposed join contract records:
 
 Let $f_a$ and $f_b$ be two frontiers and $J$ a proposed transformation or composition. A join is admissible for use $u$ only when the constituent support contracts authorize that use, interface constraints hold, and the joint qualification procedure succeeds:
 
-$$\operatorname{AdmitJoin}(J,u)=Q_a(u)\land Q_b(u)\land C_J\land Q_J(u).$$
+$$\mathrm{AdmitJoin}(J,u)=Q_a(u)\land Q_b(u)\land C_J\land Q_J(u).$$
 
 This Boolean expression is a gate over recorded decisions, not a proof that the qualification procedure is complete. Unknown conditions must not silently become true. A join may be deferred, rejected, or qualified only for exploration.
 

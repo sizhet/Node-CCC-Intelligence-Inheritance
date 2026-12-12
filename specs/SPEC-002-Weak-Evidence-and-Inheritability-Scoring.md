@@ -85,7 +85,7 @@ Transformation burden SHOULD retain separate raw cost and distortion estimates w
 
 For complete, valid feature values, an initial local ranking profile is
 
-$$Q=\operatorname{clip}_{[0,1]}(w_s S+w_r R+w_e E-w_c C-w_d D).$$
+$$Q=\mathrm{clip}_{[0,1]}(w_s S+w_r R+w_e E-w_c C-w_d D).$$
 
 Illustrative weights are w_s=0.30, w_r=0.40, w_e=0.30, w_c=0.50 and w_d=0.20. These are not learned coefficients, universal constants, probability estimates, or MTE weights. The unclipped score SHOULD also be retained to expose saturation and ties.
 

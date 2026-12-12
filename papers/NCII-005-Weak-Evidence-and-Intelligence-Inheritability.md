@@ -108,7 +108,7 @@ Weak evidence is not necessarily unreliable evidence. A highly reliable observat
 
 For a bounded MVP, define normalized features in $[0,1]$: $s$ for similarity, $r$ for structural alignment, $e$ for supporting evidence, $c$ for soft constraint conflict, and $d$ for transformation cost or distortion. An illustrative ranking score is
 
-$$Q(h)=\operatorname{clip}_{[0,1]}(w_s s+w_r r+w_e e-w_c c-w_d d).$$
+$$Q(h)=\mathrm{clip}_{[0,1]}(w_s s+w_r r+w_e e-w_c c-w_d d).$$
 
 With illustrative weights $(0.3,0.4,0.3,0.5,0.2)$, consider two proposals:
 
@@ -187,10 +187,10 @@ At a research frontier, the complete method may not yet exist. A weakly supporte
 
 Let $K_t$ be current intelligence, $G_t$ the identified gaps, and $\partial K_t$ the relevant frontier. A candidate cycle is
 
-$$C_t=\operatorname{NCII}(\partial K_t,G_t,P),$$
-$$A_t=\operatorname{Select}_{MTE}(\operatorname{Exclude}(C_t)),$$
-$$\Delta K_t^+=\operatorname{Qualify}(A_t),$$
-$$K_{t+1}=\operatorname{Update}(K_t,\Delta K_t^+).$$
+$$C_t=\mathrm{NCII}(\partial K_t,G_t,P),$$
+$$A_t=\mathrm{Select}_{MTE}(\mathrm{Exclude}(C_t)),$$
+$$\Delta K_t^+=\mathrm{Qualify}(A_t),$$
+$$K_{t+1}=\mathrm{Update}(K_t,\Delta K_t^+).$$
 
 Update may integrate, revise, branch or invalidate intelligence. It is not necessarily monotonic addition. A provisional segment may guide a sandbox experiment but must not be presented as an established support. Active support acquisition seeks new observations, experiments or independently grounded sources. Path-level qualification checks accumulated distortion and dependency, rather than trusting a chain of locally plausible links.
 

@@ -37,7 +37,7 @@ IntelligenceAsset -> Dependencies + Conditions + Evidence + Permissions
 For a node N at version v, write its associated asset collection as A(N,v). An inheritance request selects a subset K of A(N,v), possibly including assets reachable through explicit dependencies. The target candidate is expressed abstractly as:
 
 $$
-K'_B = T_{A\rightarrow B,P}(\operatorname{Select}(K,M))
+K'_B = T_{A\rightarrow B,P}(\mathrm{Select}(K,M))
 $$
 
 Here P denotes a Perspective, M a selection mask, and T a proposed transformation. Select is a structural operation, not necessarily numerical multiplication. The expression generates a candidate; it does not establish validity.

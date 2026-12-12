@@ -87,7 +87,7 @@ This is an illustrative interface, not a replacement for canonical CCC or SOS re
 An inheritance candidate can be written as
 
 $$
-M'_B=T_{A\rightarrow B,P}(\operatorname{Select}(M_A,m)),
+M'_B=T_{A\rightarrow B,P}(\mathrm{Select}(M_A,m)),
 $$
 
 where $m$ is a structured selection mask and $T$ is a declared transformation. Selection must account for dependency closure. Missing dependencies remain explicit residuals rather than silently assumed capabilities.
@@ -142,17 +142,17 @@ where $K_t$ contains object intelligence, $M_t$ method assets, $L_t$ method-lear
 A proposed cycle is
 
 $$
-C_t=\operatorname{NCII}(X_t,\mathcal P_t),\qquad
-C'_t=\operatorname{Exclude}(C_t),
+C_t=\mathrm{NCII}(X_t,\mathcal P_t),\qquad
+C'_t=\mathrm{Exclude}(C_t),
 $$
 
 $$
-A_t=\operatorname{Select}_{MTE}(C'_t,X_t),\qquad
-Q_t=\operatorname{Qualify}(A_t,E_t),
+A_t=\mathrm{Select}_{MTE}(C'_t,X_t),\qquad
+Q_t=\mathrm{Qualify}(A_t,E_t),
 $$
 
 $$
-X_{t+1}=\operatorname{Update}(X_t,Q_t,R_t).
+X_{t+1}=\mathrm{Update}(X_t,Q_t,R_t).
 $$
 
 Here $R_t$ includes newly observed residuals and failed qualification results. Update may add, revise, branch, invalidate, defer or archive intelligence. It is not a monotonic union of successful-looking outputs.

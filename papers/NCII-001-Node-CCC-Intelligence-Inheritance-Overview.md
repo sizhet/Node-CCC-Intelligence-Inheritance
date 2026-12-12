@@ -84,7 +84,7 @@ An asset may be an attribute, constraint, rule fragment, local operation, relati
 
 For a target B, perspective P, and context C, a candidate inheritance operation is:
 
-$$\widehat{\mathcal K}_B=T_{A\rightarrow B,P,C}(\operatorname{Select}(\mathcal K_A,M)).$$
+$$\widehat{\mathcal K}_B=T_{A\rightarrow B,P,C}(\mathrm{Select}(\mathcal K_A,M)).$$
 
 Here M is a selection mask or structural selector, and T is a proposed transformation. Selection need not be numerical multiplication. The result is a candidate, not an automatic update to B.
 
@@ -112,7 +112,7 @@ I concerns a specified asset K and context C. It need not be symmetric. A candid
 
 An illustrative ranking function is:
 
-$$Q=\operatorname{clip}_{[0,1]}(w_s S+w_r R+w_e E-w_c F-w_d L),$$
+$$Q=\mathrm{clip}_{[0,1]}(w_s S+w_r R+w_e E-w_c F-w_d L),$$
 
 where R is structural alignment, E supporting evidence, F constraint conflict, and L transformation cost or distortion. Inputs are normalized for this illustrative formulation. Weights require calibration; Q is not a probability or a substitute for MTE selection. Hard exclusions precede ranking, and unknown evidence must not be silently treated as confirmed evidence.
 
@@ -237,10 +237,10 @@ The cantilever is a metaphor for extending intelligence beyond its currently est
 
 Let K_t be the current intelligence state, G_t the identified gaps, and F_t the frontier. A proposed iteration is:
 
-$$C_t=\operatorname{NCII}(F_t,G_t,P_t),$$
-$$A_t=\operatorname{Select}_{MTE}(\operatorname{Exclude}(C_t)),$$
-$$\Delta K_t^+=\operatorname{Qualify}(A_t),$$
-$$K_{t+1}=\operatorname{Update}(K_t,\Delta K_t^+).$$
+$$C_t=\mathrm{NCII}(F_t,G_t,P_t),$$
+$$A_t=\mathrm{Select}_{MTE}(\mathrm{Exclude}(C_t)),$$
+$$\Delta K_t^+=\mathrm{Qualify}(A_t),$$
+$$K_{t+1}=\mathrm{Update}(K_t,\Delta K_t^+).$$
 
 Update may revise, negate, or branch existing structures rather than simply append new ones. Unqualified candidates do not become established support. The process terminates or defers when the gap is resolved, resources are exhausted, constraints fail, or expected exploration value becomes insufficient.
 

@@ -58,7 +58,7 @@ A useful engineering distinction is between representation availability, candida
 Let a Node CCC A expose a versioned set of intelligence assets K_A. Let B denote a target Node CCC, P a Perspective and C the target constraints. A candidate inheritance operation may be written as
 
 $$
-K'_{B}=T_{A\to B,P}(\operatorname{Select}(K_A,M),C).
+K'_{B}=T_{A\to B,P}(\mathrm{Select}(K_A,M),C).
 $$
 
 Here M is a selection mask or structured selector, and T is a transformation that may preserve, adapt, compose or reinterpret the selected assets. The mask need not be a numerical vector. The result is a candidate, not a theorem or an automatically admitted asset.
@@ -203,13 +203,13 @@ A research gap often lacks a complete source method. Waiting for a perfect trans
 Let K_t denote the current versioned intelligence structure, G_t its identified gaps, and F_t the frontier selected for exploration. A conceptual iteration is
 
 $$
-C_t=\operatorname{NCII}(F_t,G_t,P_t),\qquad
-A_t=\operatorname{Select}_{MTE}(\operatorname{Exclude}(C_t)),
+C_t=\mathrm{NCII}(F_t,G_t,P_t),\qquad
+A_t=\mathrm{Select}_{MTE}(\mathrm{Exclude}(C_t)),
 $$
 
 $$
-\Delta K_t^+=\operatorname{Qualify}(A_t),\qquad
-K_{t+1}=\operatorname{Update}(K_t,\Delta K_t^+).
+\Delta K_t^+=\mathrm{Qualify}(A_t),\qquad
+K_{t+1}=\mathrm{Update}(K_t,\Delta K_t^+).
 $$
 
 Update may integrate, revise, branch or invalidate assets rather than simply append them. The frontier and gaps are recomputed after the update.

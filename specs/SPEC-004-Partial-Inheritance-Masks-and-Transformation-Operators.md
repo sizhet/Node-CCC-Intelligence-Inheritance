@@ -20,7 +20,7 @@ The implementation MUST distinguish discovery, selection, transformation, qualif
 
 Let `A@v` denote a pinned source asset version, `B` the target context, `P` the source and target Perspective mapping, `M` a mask, and `T` a transformation plan. Define:
 
-$$K_s=\operatorname{Resolve}(A^v,M),\qquad K_c=T_{A\to B,P}(K_s).$$
+$$K_s=\mathrm{Resolve}(A^v,M),\qquad K_c=T_{A\to B,P}(K_s).$$
 
 Here `Resolve` includes dependency checking; `K_c` is a candidate, not a qualified result. The familiar shorthand $T(M\odot K_A)$ denotes selection, not necessarily numerical multiplication. A mask can operate on typed graph fragments, symbolic expressions, structured records, or ordered operations.
 
@@ -55,7 +55,7 @@ Masks are immutable versioned records. Editing a mask creates a new version or b
 
 Let `Req(u)` be the mandatory dependencies of unit `u`. For initial included units `S0`, the required closure is the least fixed point:
 
-$$S_{i+1}=S_i\cup\bigcup_{u\in S_i}\operatorname{Req}(u).$$
+$$S_{i+1}=S_i\cup\bigcup_{u\in S_i}\mathrm{Req}(u).$$
 
 For a finite pinned graph this terminates using a visited set. The result is a proposed closure, not permission to read or use restricted dependencies. Missing, excluded, inaccessible, or invalidated dependencies are reported as blocking residuals. Optional dependencies are recorded separately and may be proposed by MTE for further exploration.
 

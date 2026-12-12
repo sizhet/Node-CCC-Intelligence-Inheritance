@@ -118,7 +118,7 @@ $$
 A candidate transfer selects a subset M and applies a transformation T:
 
 $$
-\widehat K_B=T_{A\rightarrow B,P}(\operatorname{Select}(\mathcal K_A,M)).
+\widehat K_B=T_{A\rightarrow B,P}(\mathrm{Select}(\mathcal K_A,M)).
 $$
 
 The hat marks a candidate, not an admitted asset. Selection may operate on features, constraints, methods, relational patterns, historical failures or calling-path fragments. Transformation may rename roles, change units, adapt parameters or replace an operation with a target-compatible counterpart.
@@ -238,15 +238,15 @@ NCII proposes that small inherited assets can serve as candidate cantilever segm
 Let $K_t$ denote the current intelligence state and $G_t$ the identified gaps. A proposed recursive process is
 
 $$
-C_t=\operatorname{NCII}(\partial K_t,G_t,P),
+C_t=\mathrm{NCII}(\partial K_t,G_t,P),
 $$
 
 $$
-A_t=\operatorname{Select}_{MTE}(\operatorname{Exclude}(C_t)),
+A_t=\mathrm{Select}_{MTE}(\mathrm{Exclude}(C_t)),
 $$
 
 $$
-K_{t+1}=\operatorname{Update}(K_t,\operatorname{Qualify}(A_t)).
+K_{t+1}=\mathrm{Update}(K_t,\mathrm{Qualify}(A_t)).
 $$
 
 Update may integrate, revise, branch or invalidate assets. It is not unconditional accumulation. Each new segment must be qualified for its own use, and the path must be checked for cumulative distortion. Independent observations, controlled experiments and cross-Perspective support can prevent a chain of weak proposals from becoming a self-supporting fiction.

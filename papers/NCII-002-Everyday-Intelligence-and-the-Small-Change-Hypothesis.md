@@ -94,9 +94,9 @@ A metaphor such as a bottleneck transfers a relation involving constrained throu
 
 In NCII, a Node CCC is treated as a structured carrier of potentially inheritable intelligence. The following is a proposed interface-level abstraction, not a claim about the physical implementation of cognition:
 
-\[
+$$
 N_A=(id_A,\mathcal K_A,\mathcal R_A,\mathcal P_A,\mathcal E_A,v_A).
-\]
+$$
 
 Here the components represent identity, intelligence assets, relations, applicable Perspectives, evidence records, and version. An asset can be a feature, constraint, operation, rule fragment, path segment, failure record, or preference. Assets may themselves reference other CCCs.
 
@@ -123,9 +123,9 @@ The two assets have different evidence states and different potential destinatio
 
 Let a source node A contain assets K_A and let B denote a target context. A candidate inheritance operation can be expressed as
 
-\[
+$$
 K'_B=T_{A\rightarrow B,P}(M(K_A);C_B),
-\]
+$$
 
 where M selects a subset or structured fragment, T adapts it under Perspective P, and C_B represents target constraints. The result is a candidate contribution, not an automatic update to the target's qualified knowledge.
 
@@ -141,23 +141,23 @@ Two CCCs may be similar in a selected representation while differing in the prop
 
 For a normalized similarity measure, one possible weak-evidence retrieval band is
 
-\[
+$$
 \theta_{min}<S_P(A,B)<1.
-\]
+$$
 
 For a distance measure, an analogous band might be
 
-\[
+$$
 0<D_P(A,B)<\delta_{max}.
-\]
+$$
 
 These are illustrative retrieval policies, not universal eligibility rules. A similarity of one does not establish semantic or functional equivalence; a zero distance may reflect representational collapse. Low-similarity sources should not be excluded when other evidence supports structural correspondence.
 
 NCII therefore distinguishes similarity from directed inheritability:
 
-\[
+$$
 I_P(A\rightarrow B\mid K,C_B).
-\]
+$$
 
 The latter asks whether a particular asset K can usefully be inherited under the target conditions. It need not equal the reverse-direction value. A source can contribute a useful diagnostic clue to a target without the target contributing an equally useful clue to the source.
 
@@ -242,17 +242,17 @@ Counting fragments alone rewards clutter. Counting only successful final methods
 
 Let n_s be the number of distinct source assets called in an episode, n_c the number of distinct new candidate assets generated, and n_q the number of distinct new assets qualified within a declared scope. For n_s greater than zero, define illustrative proliferation ratios:
 
-\[
+$$
 R_g=n_c/n_s,\qquad R_v=n_q/n_s.
-\]
+$$
 
 These are descriptive ratios, not proof of net value. Qualification must use a fixed criterion, and duplicate or merely renamed assets should not inflate counts. Report the ratios alongside error rate, candidate novelty, coverage, validation cost, reuse frequency, and maintenance cost.
 
 An illustrative efficiency measure is
 
-\[
+$$
 \eta=\frac{\sum_{k\in Q}V(k)}{C_{generation}+C_{qualification}+C_{maintenance}},
-\]
+$$
 
 for positive total cost and a declared value function V. This is an evaluation proposal, not a replacement for MTE. Value and cost units must be specified; comparisons across domains may be inappropriate.
 

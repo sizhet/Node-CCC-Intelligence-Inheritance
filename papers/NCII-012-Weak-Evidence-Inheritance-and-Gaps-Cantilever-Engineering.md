@@ -145,15 +145,15 @@ These are process stages, not organizational maturity levels or mandatory sequen
 
 Let $K_t$ denote the versioned intelligence state, $G_t$ the current gap set, and $F_t$ the scoped frontier. For a set of Perspectives $\mathcal P_t$:
 
-$$C_t=\operatorname{NCII}(F_t,G_t,\mathcal P_t,K_t).$$
+$$C_t=\mathrm{NCII}(F_t,G_t,\mathcal P_t,K_t).$$
 
-$$C'_t=\operatorname{Exclude}(C_t;K_t,\text{constraints}).$$
+$$C'_t=\mathrm{Exclude}(C_t;K_t,\text{constraints}).$$
 
-$$A_t=\operatorname{Select}_{MTE}(C'_t;G_t,\text{budget}).$$
+$$A_t=\mathrm{Select}_{MTE}(C'_t;G_t,\text{budget}).$$
 
-$$\Delta K_t^+=\operatorname{Qualify}(A_t;K_t,\text{observations}).$$
+$$\Delta K_t^+=\mathrm{Qualify}(A_t;K_t,\text{observations}).$$
 
-$$K_{t+1}=\operatorname{Update}(K_t,\Delta K_t^+).$$
+$$K_{t+1}=\mathrm{Update}(K_t,\Delta K_t^+).$$
 
 Update may add, revise, invalidate, or branch intelligence. It is not necessarily monotonic set union. Candidate and failed-probe records are maintained separately from admitted positive intelligence. Recompute the frontier and gap set after every relevant update.
 
@@ -183,7 +183,7 @@ A chain of individually plausible extensions does not necessarily constitute a r
 
 For a path $\pi=(s_1,\ldots,s_n)$, define a qualification predicate relative to use $u$:
 
-$$Q(\pi,u)=\operatorname{Check}(\text{scope},\text{compatibility},\text{dependencies},\text{evidence},\text{end-to-end behavior}).$$
+$$Q(\pi,u)=\mathrm{Check}(\text{scope},\text{compatibility},\text{dependencies},\text{evidence},\text{end-to-end behavior}).$$
 
 This is not a probability formula. Even if every segment passes a local check, the path may fail because their scopes do not compose. Path-level tests are therefore required before relying on the combined method.
 

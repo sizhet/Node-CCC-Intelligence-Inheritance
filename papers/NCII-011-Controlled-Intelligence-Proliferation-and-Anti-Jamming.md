@@ -34,7 +34,7 @@ An asset may represent a feature, constraint, operation, relationship, failure c
 
 For a source node $a$, target node $b$, Perspective $P$, selection mask $M$, and transformation $T$, a proposed inherited asset is
 
-$$\hat{k}_b=T_{a\to b,P}(\operatorname{Select}(K(a,v),M)).$$
+$$\hat{k}_b=T_{a\to b,P}(\mathrm{Select}(K(a,v),M)).$$
 
 The hat denotes a candidate, not an established capability. The candidate carries source versions, dependency closure, applicability conditions, transformation history and unresolved residuals. Multiple sources may contribute to a composite candidate.
 

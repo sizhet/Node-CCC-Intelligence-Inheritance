@@ -77,11 +77,11 @@ This illustrative schema is not a finalized API. SPEC-010 and SPEC-011 are inten
 
 Let $K_t$ be the current versioned intelligence structure, $F_t$ its active frontier, and $G_t$ the set of relevant gaps. The candidate generation process is
 
-$$C_t=\operatorname{NCII}(F_t,G_t,\mathcal P_t,K_t).$$
+$$C_t=\mathrm{NCII}(F_t,G_t,\mathcal P_t,K_t).$$
 
 After low-cost exclusion and MTE selection, qualification produces a proposed update $\Delta K_t$. The update may contain qualified assets, negative intelligence, revised conditions, invalidations or new residuals.
 
-$$K_{t+1}=\operatorname{Update}(K_t,\Delta K_t).$$
+$$K_{t+1}=\mathrm{Update}(K_t,\Delta K_t).$$
 
 A frontier recomputation determines which segments are eligible to support another step. The state transition is not necessarily monotonic: a counterexample may reduce the qualified frontier while improving the reliability of the intelligence structure.
 

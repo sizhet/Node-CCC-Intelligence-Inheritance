@@ -154,7 +154,7 @@ A response MUST distinguish Complete, Partial, Deferred and Failed requests. Com
 
 For a discovered source A and target B, construct a candidate using
 
-$$K_c=T_{A\rightarrow B,P}(\operatorname{Resolve}(A^v,M)).$$
+$$K_c=T_{A\rightarrow B,P}(\mathrm{Resolve}(A^v,M)).$$
 
 M is the inheritance mask; Resolve includes dependency checks; T is the transformation plan. The candidate IIE MUST retain source versions, mapping, applicable constraints, evidence roots, residuals and discovery route.
 

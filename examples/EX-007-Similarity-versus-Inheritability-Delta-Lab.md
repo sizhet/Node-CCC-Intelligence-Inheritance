@@ -49,7 +49,7 @@ where the source and target versions, perspective, selected intelligence, mask, 
 
 Following SPEC-002, use the illustrative ranking feature profile
 
-$$Q=\operatorname{clip}_{[0,1]}(0.30S+0.40R+0.30E-0.50C-0.20D).$$
+$$Q=\mathrm{clip}_{[0,1]}(0.30S+0.40R+0.30E-0.50C-0.20D).$$
 
 Here S is a normalized retrieval feature, R structural alignment, E supporting evidence, C soft constraint conflict, and D transformation cost/distortion under a declared rubric. Hard constraint failures are separate gates. The fixture uses nonnegative cosine values directly as S; a production profile must declare its normalization. Unknown values are not zero. Weights are candidate engineering choices and must be tested against alternatives.
 

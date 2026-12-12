@@ -202,11 +202,11 @@ A practical implementation can track root identifiers, dependency edges, version
 
 Near a Gap, complete solutions and strict membership relationships may be unavailable. Weak-evidence inheritance provides candidate fragments from which a Growing Intelligence Cantilever can be extended. Let $K_t$ denote the current qualified intelligence structure, $G_t$ the identified gaps, and $\partial K_t$ the active frontier. A candidate processing skeleton is
 
-$$C_t=\operatorname{NCII}(\partial K_t,G_t,P_t),$$
-$$C'_t=\operatorname{Exclude}_{scoped}(C_t),$$
-$$A_t=\operatorname{Select}_{MTE}(C'_t,B_t),$$
-$$\Delta K_t^+=\operatorname{Qualify}(A_t),$$
-$$K_{t+1}=\operatorname{Update}(K_t,\Delta K_t^+).$$
+$$C_t=\mathrm{NCII}(\partial K_t,G_t,P_t),$$
+$$C'_t=\mathrm{Exclude}_{scoped}(C_t),$$
+$$A_t=\mathrm{Select}_{MTE}(C'_t,B_t),$$
+$$\Delta K_t^+=\mathrm{Qualify}(A_t),$$
+$$K_{t+1}=\mathrm{Update}(K_t,\Delta K_t^+).$$
 
 Here $B_t$ is the remaining resource budget. Qualification and update include admission checks; update may branch, revise or invalidate existing structures rather than merely append new assets. An empty qualified delta is a legitimate outcome.
 

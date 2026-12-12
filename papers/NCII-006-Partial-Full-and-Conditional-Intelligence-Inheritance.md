@@ -79,7 +79,7 @@ A strict hierarchical relation can supply a powerful candidate-generation rule. 
 A selection mask identifies the intelligence proposed for inheritance. For an ordered asset inventory, a simple binary mask is $m_i\in\{0,1\}$. More generally, a mask is a typed selector over asset identifiers, subfields, relations and procedure fragments.
 
 $$
-J=\operatorname{Select}(\mathcal K_A,M,P,g).
+J=\mathrm{Select}(\mathcal K_A,M,P,g).
 $$
 
 The notation $M\odot\mathcal K_A$ may be used informally for selection, but it is not necessarily numerical multiplication. A real implementation should support explicit identifiers and dependency-aware projections.

@@ -20,9 +20,9 @@ An IIE is not merely a similarity link, a differential-tree membership edge, a c
 
 Let an edge revision be represented by
 
-\[
+$$
  e^v=(id,v,A,B,P,K,T,C,E,R,Q,U,Z).
-\]
+$$
 
 Here A is the set of version-pinned source references; B is the target context; P is the perspective mapping; K is the selected intelligence; T is the transformation; C is the applicability contract; E is the evidence dependency set; R is the residual set; Q is the qualification record; U is the permission set; and Z is the lifecycle state.
 
@@ -200,9 +200,9 @@ Recursive Support additionally requires path-level qualification, valid dependen
 
 An IIE MUST preserve the identities of original evidence observations through inheritance and transformation. For a derived edge e with parent edges p, its root evidence set is
 
-\[
+$$
  Roots(e)=DirectRoots(e)\cup\bigcup_{p\in Parents(e)}Roots(p).
-\]
+$$
 
 Set union prevents duplicate identifiers from being counted repeatedly; it does not establish statistical independence between different identifiers. Shared instruments, datasets, prompts, observers or underlying events SHOULD be represented as dependency groups. Unknown dependence MUST remain explicit.
 
