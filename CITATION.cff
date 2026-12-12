@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it using the metadata below. Please identify the specific version and research asset used, and distinguish proposed mechanisms from validated results."
+title: "Node CCC Intelligence Inheritance (NCII): From Weak-Evidence Reasoning and Everyday Intelligence Inheritance to Growing Intelligence Cantilevers and Autonomous Method Learning"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: "0.1.0"
+repository-code: "https://github.com/sizhet/Node-CCC-Intelligence-Inheritance"
+abstract: >-
+  NCII proposes a structural intelligence framework for discovering, representing,
+  transferring, qualifying, and growing reusable intelligence fragments. It extends
+  strict transfer and deductive reasoning with directional, partial, conditional,
+  transformed, and weak-evidence inheritance across nodes, relations, paths,
+  differential trees, and weak inheritance networks. It introduces governed
+  candidate generation, low-cost exclusion, MTE selection, provenance-aware
+  anti-jamming, and Growing Intelligence Cantilevers (GIC) for incremental gap
+  exploration, active support acquisition, and recursive extension. The framework
+  also investigates LLM-assisted active distillation, autonomous method learning,
+  and collective research intelligence. Version 0.1.0 is an initial research
+  release comprising proposed models, engineering specifications, synthetic
+  reference examples, testable hypotheses, and open research directions. It does
+  not establish comparative performance or autonomous learning capabilities.
+keywords:
+  - Structural Intelligence
+  - Node CCC Intelligence Inheritance
+  - weak-evidence reasoning
+  - partial intelligence inheritance
+  - directional inheritability
+  - differential trees
+  - intelligence inheritance edges
+  - Growing Intelligence Cantilevers
+  - active support acquisition
+  - controlled intelligence proliferation
+  - method learning
+  - large language models
+  - collective learning
+# Add date-released and doi after the actual release and DOI registration.
+# Confirm repository URL, author metadata, and license before publication.
+# Add license only after confirming the SPDX identifier of the repository LICENSE.

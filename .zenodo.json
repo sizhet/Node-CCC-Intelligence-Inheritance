@@ -1,0 +1,34 @@
+{
+  "title": "Node CCC Intelligence Inheritance (NCII): From Weak-Evidence Reasoning and Everyday Intelligence Inheritance to Growing Intelligence Cantilevers and Autonomous Method Learning",
+  "version": "0.1.0",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    }
+  ],
+  "description": "<p>Node CCC Intelligence Inheritance (NCII) is a Structural Intelligence (SI) research framework investigating how existing intelligence can be selectively inherited, transformed, qualified, and extended into new contexts, including cases where strict deductive relationships or established differential trees are unavailable.</p><p>The research begins with everyday borrowing, imitation, generalization, metaphor, and the Small-Change Intelligence Hypothesis. It distinguishes similarity from directional inheritability and proposes partial, full, conditional, transformed, composite, and negative intelligence inheritance. Versioned Intelligence Inheritance Edges, multi-directional differential-tree operations, weak inheritance networks, and multi-perspective Two-Ways CCC investigation provide candidate computational mechanisms.</p><p>NCII combines open candidate generation with controlled admission through low-cost exclusion, MTE-guided selection, scoped qualification, provenance tracking, and anti-jamming controls. Its Growing Intelligence Cantilever (GIC) framework investigates how weak-evidence inheritance may support incremental gap exploration, active support acquisition, recursive extension, distortion control, and reversible structural evolution. Qualified reuse does not automatically grant recursive-support permission.</p><p>The framework further investigates large language models as potential pioneers of implicit inheritance intelligence, active distillation, and hybrid LLM–SI architectures for growing method intelligence and method-learning intelligence. Collective Learning and open research relay are integral to the research organization.</p><p>Version 0.1.0 is an initial research release organized around 16 papers, 12 specifications, 12 synthetic reference examples, 8 extensions, 6 research documents, and 18 conceptual figures. It proposes testable hypotheses and a staged MVP validation roadmap. The examples and conceptual diagrams do not establish empirical performance, autonomous learning capability, or biological mechanisms. Independent implementation, comparative validation, counterexamples, and incremental research relay are invited.</p>",
+  "keywords": [
+    "Structural Intelligence",
+    "Node CCC Intelligence Inheritance",
+    "Weak-Evidence Reasoning",
+    "Small-Change Intelligence",
+    "Partial Intelligence Inheritance",
+    "Directional Inheritability",
+    "Differential Trees",
+    "Growing Intelligence Cantilevers",
+    "Active Support Acquisition",
+    "Controlled Intelligence Proliferation",
+    "Method Learning",
+    "Large Language Models",
+    "Collective Learning"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sizhet/Node-CCC-Intelligence-Inheritance",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+Node CCC Intelligence Inheritance (NCII)
+From Weak-Evidence Reasoning and Everyday Intelligence Inheritance to Growing Intelligence Cantilevers and Autonomous Method Learning
+
+Version 0.1.0 | December 2026 | Initial Research Release
+
+When we encounter a new problem, we rarely begin with nothing. We borrow a small idea from an earlier experience, imitate a successful action, adapt a familiar method to an unfamiliar situation, or learn from someone else's mistake. Much of everyday intelligence travels in small, incomplete, context-dependent fragments rather than through complete theories or strictly deductive arguments.
+
+Node CCC Intelligence Inheritance (NCII) investigates how such fragments of intelligence can be discovered, represented, selectively inherited, transformed, qualified, and accumulated into growing computational intelligence. The Small-Change Intelligence Hypothesis motivates the systematic discovery and digitalization of these frequently overlooked fragments of everyday knowledge, experience, preference, and method.
+
+NCII extends the scope of intelligence inheritance beyond strict hierarchical transfer and syllogistic reasoning. Weak evidence may justify exploring a candidate inheritance without establishing its correctness. Similarity and directional inheritability are treated as distinct quantities: a highly similar object may offer little transferable intelligence, while a seemingly distant object may contain a useful structural relation or method fragment.
+
+The proposed architecture includes versioned intelligence assets, partial inheritance masks, transformation operators, Intelligence Inheritance Edges (IIEs), multi-directional differential-tree operations, weak inheritance networks, and multi-perspective qualification through Two-Ways CCC. It also investigates whether repeated, qualified inheritance can contribute to the discovery and growth of new organizational structures, rather than requiring a complete classification tree in advance.
+
+Open generation is coupled with controlled admission. Low-cost exclusion, MTE-guided selection, scoped qualification, provenance tracking, and bounded computational budgets are proposed to control candidate proliferation, learning congestion, structural pollution, and false evidence amplification. Candidate generation, qualified reuse, and permission to support further recursive growth remain distinct operational states.
+
+A central engineering direction is Growing Intelligence Cantilever (GIC). Starting from an existing intelligence anchor, a system may explore an unresolved gap through successive partial inheritance and qualified extensions. Active support acquisition, independent observations, counterexamples, controlled experiments, and multi-source or multi-plane exploration may strengthen or revise the growing structure. Each extension must earn its own qualification; successful local reuse does not automatically establish recursive support. The cantilever is a computational metaphor, not a claim of physical equivalence.
+
+NCII further investigates large language models as potential pioneers of implicit inheritance intelligence. Active distillation and explicit structural qualification may provide complementary capabilities for discovering reusable method fragments, learning methods, and eventually improving the methods by which new methods are learned. These are research hypotheses, not established claims about internal LLM mechanisms or autonomous intelligence performance.
+
+The v0.1.0 research collection is organized around 16 core papers, 12 computational specifications, 12 reference examples, 8 extensions, 6 research-governance documents, and 18 conceptual figures. It proposes 14 initial inheritance primitives, 18 structural claims, 12 testable hypotheses, and a six-stage bottom-up MVP roadmap. These counts describe the planned release collection. The specifications and synthetic examples provide starting points for implementation and comparative evaluation; they do not constitute completed empirical validation.
+
+NCII invites researchers, engineers, educators, and everyday observers to participate in collective learning. A small intelligence fragment, an unexpected analogy, a failed transfer, a counterexample, a reproducible experiment, or a better qualification method can become a useful Relay Piece. The long-term objective is to investigate whether governed intelligence inheritance can support sustainable intelligence growth and an accumulating comparative advantage in human-AI research and method learning.
+
+The value of intelligence lies not only in what it knows, but also in what other intelligence can inherit from it, and what new intelligence can grow from that inheritance.
+
+Research repository:
+https://github.com/sizhet/Node-CCC-Intelligence-Inheritance
+
+Keywords: Structural Intelligence; Node CCC Intelligence Inheritance; Weak-Evidence Reasoning; Small-Change Intelligence; Partial Intelligence Inheritance; Directional Inheritability; Differential Trees; Growing Intelligence Cantilevers; Active Support Acquisition; Controlled Intelligence Proliferation; Method Learning; Large Language Models; Collective Learning.
