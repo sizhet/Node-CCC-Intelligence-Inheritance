@@ -136,7 +136,7 @@ External asset retention is not equivalent to model parameter learning. Autonomo
 
 ## 8. Research assets and navigation
 
-| Directory | Planned v0.1.0 contents | Purpose |
+| Directory | v0.1.0 contents | Purpose |
 |---|---:|---|
 | [papers/](papers/) | 16 | Research foundations and architecture |
 | [specs/](specs/) | 12 | Data models, operations and interfaces |

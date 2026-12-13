@@ -371,7 +371,7 @@ Important open questions include how to choose asset granularity, how to calibra
 
 Readers can contribute everyday examples, counterexamples, executable primitives, alternative data models, reproducible benchmarks, domain-specific validation methods, or simpler competing architectures. A failed inheritance attempt with a clear explanation may be as valuable as a successful one.
 
-Related repository entry points are `../specs/SPEC-012-LLM-NCII-Hybrid-and-Active-Distillation-API.md`, `../examples/EX-012-Autonomous-Method-Growth-through-Partial-Inheritance-Lab.md`, and `../research/MVP-VALIDATION-ROADMAP.md`. These are planned companion assets in the v0.1.0 repository structure.
+Related repository entry points are `../specs/SPEC-012-LLM-NCII-Hybrid-and-Active-Distillation-API.md`, `../examples/EX-012-Autonomous-Method-Growth-through-Partial-Inheritance-Lab.md`, and `../research/MVP-VALIDATION-ROADMAP.md`. These are companion assets in the v0.1.0 repository structure.
 
 ## 20. Conclusion
 

@@ -29,7 +29,6 @@ We call this the **Small-Change Hypothesis**: a substantial and practically impo
 
 NCII asks whether this familiar phenomenon can be organized into controllable digital engineering.
 
-<!-- Planned figure: insert the following reference when the figure asset is available. -->
 ![Fig-001 — NCII research architecture](../figures/Fig-001-Node-CCC-Intelligence-Inheritance-Overview.png)
 
 *Figure 1. Proposed architecture: everyday intelligence, inheritable CCC assets, weak-evidence discovery, MTE governance, qualification, and recursive frontier growth. The diagram is conceptual, not evidence of implementation.*
@@ -331,4 +330,4 @@ The framework's promise lies not in unrestricted generation but in controllable,
 - Pan, S. J., & Yang, Q. (2010). A survey on transfer learning. *IEEE Transactions on Knowledge and Data Engineering*, 22(10), 1345–1359.
 - SI research context: [IBMT](https://github.com/sizhet/Imitation-Based-Method-Transfer), [GRMI](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence), [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence), [MES-SI](https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence), [RDI](https://github.com/sizhet/Residual-and-Directional-Intelligence), and [CICWE](https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding).
 
-*References are introductory research pointers, not a systematic literature review. Repository companion documents and figures are planned assets for v0.1.0.*
+*References are introductory research pointers, not a systematic literature review. Repository companion documents and figures are assets for v0.1.0.*

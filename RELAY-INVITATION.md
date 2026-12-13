@@ -193,7 +193,7 @@ relay/
 
 Only create subdirectories that are needed. A small correction or single fixture can be submitted without this full structure. The directory above is a proposed organization, not a claim that a contribution workflow or automated review service is already operational.
 
-Each Relay README should explain its scope, dependencies, evidence status, changes relative to the parent research, reproduction instructions where applicable, and remaining residuals. Use relative links and preserve version references. See [relay/README.md](relay/README.md) for the planned entry point.
+Each Relay README should explain its scope, dependencies, evidence status, changes relative to the parent research, reproduction instructions where applicable, and remaining residuals. Use relative links and preserve version references. See [relay/README.md](relay/README.md) for the entry point.
 
 ## 13. Participation, attribution, and responsible reuse
 

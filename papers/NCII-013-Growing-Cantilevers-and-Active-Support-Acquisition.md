@@ -279,7 +279,7 @@ The proposed GIC architecture combines these mechanisms with MTE governance, pat
 
 - Previous: [NCII-012 — Weak-Evidence Inheritance and Gaps Cantilever Engineering](NCII-012-Weak-Evidence-Inheritance-and-Gaps-Cantilever-Engineering.md)
 - Next: [NCII-014 — Multi-Source and Multi-Plane Gap Exploration](NCII-014-Multi-Source-and-Multi-Plane-Gap-Exploration.md)
-- Planned specifications: [SPEC-010](../specs/SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md), [SPEC-011](../specs/SPEC-011-Cantilever-Extension-and-Active-Support-Algorithms.md)
+- Specifications: [SPEC-010](../specs/SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md), [SPEC-011](../specs/SPEC-011-Cantilever-Extension-and-Active-Support-Algorithms.md)
 - Planned labs: [EX-009](../examples/EX-009-Growing-Intelligence-Cantilever-Lab.md), [EX-010](../examples/EX-010-Multi-Source-Cantilever-and-Active-Support-Lab.md)
 - Research: [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md), [Open Residuals and Relay](../research/OPEN-RESIDUALS-AND-RELAY.md)
 

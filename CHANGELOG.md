@@ -70,9 +70,9 @@ This file records significant changes to the research framework, computational s
 
 ### Added — Research asset inventory
 
-The initial edition is organized according to the following planned repository inventory. See [CONTENTS.md](CONTENTS.md) for the full manifest.
+The initial edition is organized according to the following repository inventory. See [CONTENTS.md](CONTENTS.md) for the full manifest.
 
-| Asset group | Planned files | Scope |
+| Asset group | Files | Scope |
 |---|---:|---|
 | `papers/` | 16 | NCII-001–016: foundations, organization, governance, GIC, hybrid learning |
 | `specs/` | 12 | SPEC-001–012: data models, operations, lifecycle, algorithms, APIs |
@@ -82,7 +82,7 @@ The initial edition is organized according to the following planned repository i
 | `figures/` | 18 | Fig-001–018: conceptual and computational architecture illustrations |
 | Root and release assets | 14 | Navigation, glossary, figure index, future directions, invitation, changelog, citation, license, metadata, release notes, ResearchGate materials |
 | Implementation and relay entry points | 2 | Implementation and Relay README files |
-| **Total** | **88** | Planned initial snapshot, excluding future implementation code and additional Relay Pieces |
+| **Total** | **88** | Initial snapshot, excluding future implementation code and additional Relay Pieces |
 
 The counts describe the intended release manifest, not an independently audited inventory of the final repository.
 

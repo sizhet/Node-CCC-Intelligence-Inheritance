@@ -288,6 +288,6 @@ Open research questions include semantic duplicate detection without loss of nov
 
 Researchers are invited to contribute adversarial workloads, counterexamples, independent support acquisition methods and alternative scheduling policies. The central hypothesis is that governed inheritance can produce more durable intelligence per unit of resource than uncontrolled proliferation without eliminating valuable weak-evidence exploration.
 
-Related documents: [SPEC-003](SPEC-003-Intelligence-Inheritance-Edge-and-Lifecycle.md), [SPEC-007](SPEC-007-Multi-Perspective-and-Two-Ways-CCC-Qualification.md), [SPEC-008](SPEC-008-MTE-Selection-and-Low-Cost-Exclusion.md), [SPEC-010](SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md), and [EX-008](../examples/EX-008-MTE-Exclusion-and-Learning-Jam-Stress-Lab.md). Forward references follow the planned repository structure.
+Related documents: [SPEC-003](SPEC-003-Intelligence-Inheritance-Edge-and-Lifecycle.md), [SPEC-007](SPEC-007-Multi-Perspective-and-Two-Ways-CCC-Qualification.md), [SPEC-008](SPEC-008-MTE-Selection-and-Low-Cost-Exclusion.md), [SPEC-010](SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md), and [EX-008](../examples/EX-008-MTE-Exclusion-and-Learning-Jam-Stress-Lab.md). Forward references follow the repository structure.
 
 > Intelligence may proliferate through inheritance, but evidence must not multiply merely because intelligence has circulated.

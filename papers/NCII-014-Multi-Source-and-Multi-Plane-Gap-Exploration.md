@@ -14,7 +14,7 @@ This paper extends Growing Intelligence Cantilever (GIC) engineering from a sing
 
 ![Multi-source and multi-plane gap exploration](../figures/Fig-015-Multi-Source-and-Multi-Plane-Gap-Exploration.png)
 
-*Figure 15. Proposed architecture: distributed sources respond through organizational planes; NCII selects inheritable fragments; MTE governs exploration; independently qualified cantilevers may meet, complement or challenge one another. The figure is a planned repository asset.*
+*Figure 15. Proposed architecture: distributed sources respond through organizational planes; NCII selects inheritable fragments; MTE governs exploration; independently qualified cantilevers may meet, complement or challenge one another.*
 
 ## 1. A familiar way of solving unfamiliar problems
 
@@ -301,9 +301,9 @@ The central proposal is not to make every cantilever longer. It is to make the e
 - [NCII-010 — MTE-Governed Inheritance and Low-Cost Exclusion](NCII-010-MTE-Governed-Inheritance-and-Low-Cost-Exclusion.md)
 - [NCII-012 — Weak-Evidence Inheritance and Gaps Cantilever Engineering](NCII-012-Weak-Evidence-Inheritance-and-Gaps-Cantilever-Engineering.md)
 - [NCII-013 — Growing Cantilevers and Active Support Acquisition](NCII-013-Growing-Cantilevers-and-Active-Support-Acquisition.md)
-- [SPEC-010 — GIC Data Model](../specs/SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md) (planned)
-- [SPEC-011 — Cantilever Extension and Active Support Algorithms](../specs/SPEC-011-Cantilever-Extension-and-Active-Support-Algorithms.md) (planned)
-- [EX-010 — Multi-Source Cantilever and Active Support Lab](../examples/EX-010-Multi-Source-Cantilever-and-Active-Support-Lab.md) (planned)
-- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) (planned)
+- [SPEC-010 — GIC Data Model](../specs/SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md)
+- [SPEC-011 — Cantilever Extension and Active Support Algorithms](../specs/SPEC-011-Cantilever-Extension-and-Active-Support-Algorithms.md)
+- [EX-010 — Multi-Source Cantilever and Active Support Lab](../examples/EX-010-Multi-Source-Cantilever-and-Active-Support-Lab.md) 
+- [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md) 
 
 External SI research context: [Mountain-Echo Search and Structural Intelligence](https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence); [Residual and Directional Intelligence](https://github.com/sizhet/Residual-and-Directional-Intelligence); [Dynamic Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization). These links identify related project repositories; their current contents and release status have not been independently checked for this paper.

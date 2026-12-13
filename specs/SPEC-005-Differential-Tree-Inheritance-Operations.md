@@ -269,4 +269,4 @@ Contributors are invited to supply small trees, counterexamples, alternative Per
 
 > A differential tree should guide the search for inheritable intelligence without deciding in advance what intelligence is entitled to cross its branches.
 
-The six operation families, adapter contracts, algorithm and acceptance tests are proposed for v0.1.0. No implementation or experiment has been executed for this specification. Figure and subsequent specification references follow the planned repository layout and require integration checks before release.
+The six operation families, adapter contracts, algorithm and acceptance tests are proposed for v0.1.0. No implementation or experiment has been executed for this specification. Figure and subsequent specification references follow the repository layout and require integration checks before release.

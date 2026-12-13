@@ -12,7 +12,7 @@ A familiar object, an earlier mistake, or a partially analogous process can sugg
 
 ![Similarity versus intelligence inheritability](../figures/Fig-005-Similarity-versus-Intelligence-Inheritability.png)
 
-*Figure 005 (planned). Similarity provides a possible calling signal; asset selection, context, transformation and qualification determine whether a particular inheritance is useful.*
+*Figure 005. Similarity provides a possible calling signal; asset selection, context, transformation and qualification determine whether a particular inheritance is useful.*
 
 ## 1. An everyday starting point
 
@@ -271,4 +271,4 @@ The central research invitation is to make weak evidence productive without maki
 - [EX-007 — Similarity versus Inheritability Delta Lab](../examples/EX-007-Similarity-versus-Inheritability-Delta-Lab.md)
 - [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md)
 
-*Release note: forward links and the figure reference are planned repository assets. No benchmark has been executed for this paper; all numerical examples are synthetic.*
+*Release note: forward links and the figure reference are repository assets. No benchmark has been executed for this paper; all numerical examples are synthetic.*

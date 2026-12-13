@@ -339,4 +339,4 @@ The central principle is that intelligence need not travel as an indivisible pac
 - [EX-007 — Similarity versus Inheritability Delta Lab](../examples/EX-007-Similarity-versus-Inheritability-Delta-Lab.md)
 - [Research validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Repository links and figure references follow the planned v0.1.0 structure; some destinations may not yet exist. This paper contains proposed models, illustrative calculations and experiment designs, not empirical results.*
+*Repository links and figure references follow the v0.1.0 structure; some destinations may not yet exist. This paper contains proposed models, illustrative calculations and experiment designs, not empirical results.*

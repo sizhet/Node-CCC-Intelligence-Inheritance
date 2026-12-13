@@ -259,6 +259,6 @@ Read [NCII-002](../papers/NCII-002-Everyday-Intelligence-and-the-Small-Change-Hy
 
 Next: [EX-002 — Learning by Imitation and One-to-Many Generalization Lab](EX-002-Learning-by-Imitation-and-One-to-Many-Generalization-Lab.md).
 
-**Evidence status:** proposed lab protocol and synthetic worked calculation; implementation, participant studies and comparative experiments remain open. Repository-relative links follow the planned v0.1.0 structure and require verification at release.
+**Evidence status:** proposed lab protocol and synthetic worked calculation; implementation, participant studies and comparative experiments remain open. Repository-relative links follow the v0.1.0 structure and require verification at release.
 
 > A small piece of intelligence may travel farther than the complete method from which it came, but its conditions and limits must travel with it.

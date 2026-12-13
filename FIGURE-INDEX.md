@@ -6,7 +6,7 @@ Version: v0.1.0 | December 2026
 
 ## 1. Purpose and conventions
 
-This index defines the planned figure manifest, placement and qualification requirements for the NCII research release. Figures are conceptual research illustrations, not evidence of implemented capabilities. The textual specifications govern computational semantics whenever an illustration conflicts with them. All filenames are case-sensitive. The manifest does not certify that the current rendered images satisfy these requirements.
+This index defines the figure manifest, placement and qualification requirements for the NCII research release. Figures are conceptual research illustrations, not evidence of implemented capabilities. The textual specifications govern computational semantics whenever an illustration conflicts with them. All filenames are case-sensitive. The manifest does not certify that the current rendered images satisfy these requirements.
 
 ## 2. Figure manifest and placement
 

@@ -278,4 +278,4 @@ Weak-evidence inheritance opens a large space of possible intelligence. Low-cost
 - [SPEC-009 — Anti-Jamming, Provenance and Proliferation Control](../specs/SPEC-009-Anti-Jamming-Provenance-and-Proliferation-Control.md)
 - [EX-008 — MTE Exclusion and Learning Jam Stress Lab](../examples/EX-008-MTE-Exclusion-and-Learning-Jam-Stress-Lab.md)
 
-*Forward links refer to planned v0.1.0 repository assets.*
+*Forward links refer to v0.1.0 repository assets.*

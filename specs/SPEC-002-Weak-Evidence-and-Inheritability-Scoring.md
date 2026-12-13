@@ -252,6 +252,6 @@ Readers are invited to contribute small counterexamples: highly similar objects 
 
 ## 17. Specification status
 
-This document is a v0.1.0 candidate specification. The scoring profile, numerical examples, schema, API and acceptance tests are proposed engineering artifacts. They have not been empirically calibrated, implemented or validated here. The figure reference is reserved for the planned repository figure. The next specification defines the IIE lifecycle that consumes these assessments.
+This document is a v0.1.0 candidate specification. The scoring profile, numerical examples, schema, API and acceptance tests are proposed engineering artifacts. They have not been empirically calibrated, implemented or validated here. The figure reference is reserved for the repository figure. The next specification defines the IIE lifecycle that consumes these assessments.
 
 **Design principle:** Similarity opens a door; directional inheritability identifies what might pass through it; qualification determines what may be retained and used.

@@ -297,7 +297,7 @@ Open research questions include how to compare heterogeneous gap distances, cali
 
 ## 18. Integration and design principle
 
-Read with [SPEC-010](SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md), [SPEC-007](SPEC-007-Multi-Perspective-and-Two-Ways-CCC-Qualification.md), [SPEC-008](SPEC-008-MTE-Selection-and-Low-Cost-Exclusion.md), [SPEC-009](SPEC-009-Anti-Jamming-Provenance-and-Proliferation-Control.md), [NCII-013](../papers/NCII-013-Growing-Cantilevers-and-Active-Support-Acquisition.md) and the planned [EX-009](../examples/EX-009-Growing-Intelligence-Cantilever-Lab.md) and [EX-010](../examples/EX-010-Multi-Source-Cantilever-and-Active-Support-Lab.md). The subsequent SPEC-012 defines the proposed LLM–NCII hybrid interface. Relative references follow the planned repository layout.
+Read with [SPEC-010](SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md), [SPEC-007](SPEC-007-Multi-Perspective-and-Two-Ways-CCC-Qualification.md), [SPEC-008](SPEC-008-MTE-Selection-and-Low-Cost-Exclusion.md), [SPEC-009](SPEC-009-Anti-Jamming-Provenance-and-Proliferation-Control.md), [NCII-013](../papers/NCII-013-Growing-Cantilevers-and-Active-Support-Acquisition.md) and [EX-009](../examples/EX-009-Growing-Intelligence-Cantilever-Lab.md) and [EX-010](../examples/EX-010-Multi-Source-Cantilever-and-Active-Support-Lab.md). The subsequent SPEC-012 defines the proposed LLM–NCII hybrid interface. Relative references follow the repository layout.
 
 > Grow intelligence from qualified support, seek new support when the frontier demands it, and never confuse the length of an inheritance path with the strength of its evidence.
 

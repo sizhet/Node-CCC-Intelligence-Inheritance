@@ -283,6 +283,6 @@ Readers are invited to contribute small examples of a method that fails as a who
 - [SPEC-005 — Differential Tree Inheritance Operations](SPEC-005-Differential-Tree-Inheritance-Operations.md)
 - [SPEC-010 — Growing Intelligence Cantilever Data Model](SPEC-010-Growing-Intelligence-Cantilever-Data-Model.md)
 
-The registry, schemas, algorithms and acceptance tests are candidate v0.1.0 designs. Later repository assets are planned references; implementation, interoperability checks and empirical validation remain open.
+The registry, schemas, algorithms and acceptance tests are candidate v0.1.0 designs. Later repository assets are references; implementation, interoperability checks and empirical validation remain open.
 
 > When a whole method cannot cross a gap, a carefully selected fragment may still become the beginning of a new method — provided its dependencies, transformations and limits travel with it.

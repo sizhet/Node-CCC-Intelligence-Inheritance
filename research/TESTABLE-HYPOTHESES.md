@@ -293,7 +293,7 @@ Useful contributions include a simpler competing algorithm, a failed analogy, an
 - [Implementation entry](../implementation/README.md)
 - [Relay entry](../relay/README.md)
 
-These references follow the planned v0.1.0 repository layout and require final release link checking.
+These references follow the v0.1.0 repository layout and require final release link checking.
 
 ## 12. Closing principle
 

@@ -148,7 +148,7 @@ Figures are conceptual illustrations, not independent evidence. Quantitative ill
 | Independent validation | Claims → Hypotheses → Baselines → MVP roadmap |
 | Collective learning | Open residuals → Primitive registry → Relay invitation |
 
-## 10. Planned release inventory
+## 10. Release inventory
 
 | Category | Files |
 |---|---:|
@@ -170,7 +170,7 @@ The 54 research texts and 18 figures constitute 72 core assets. The 88-file tota
 - Confirm figure numbering, terminology, evidence labels and image legibility.
 - Reconcile claims, hypotheses, residuals, specifications and fixtures by stable identifiers.
 - Verify citation authorship, license and metadata before release; add only an actually assigned DOI.
-- Keep planned implementation separate from executed results and independent validation.
+- Keep implementation separate from executed results and independent validation.
 - Record corrections and new residuals rather than silently overwriting research history.
 
 A contents index is a navigation interface for collective learning: each asset should be independently discoverable, reusable within its scope, and open to qualified revision.

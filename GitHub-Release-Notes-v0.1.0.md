@@ -93,7 +93,7 @@ The long-term research question is whether qualified method-learning assets can 
 
 ## 7. Research assets included in the release plan
 
-| Asset family | Planned count |
+| Asset family | Count |
 |---|---:|
 | Core research papers | 16 |
 | Engineering specifications | 12 |
@@ -104,7 +104,7 @@ The long-term research question is whether qualified method-learning assets can 
 | Root, implementation, and relay supporting files | 16 |
 | **Total** | **88** |
 
-The 54 core research texts are complemented by 18 figures and supporting release assets. The research plan includes 18 structural claims, 12 testable hypotheses, 18 open residuals, and 14 initial inheritance primitives. Counts describe the planned v0.1.0 inventory and should be reconciled with the final tagged repository.
+The 54 core research texts are complemented by 18 figures and supporting release assets. The research plan includes 18 structural claims, 12 testable hypotheses, 18 open residuals, and 14 initial inheritance primitives. Counts describe the v0.1.0 inventory and should be reconciled with the final tagged repository.
 
 ## 8. Where to begin
 

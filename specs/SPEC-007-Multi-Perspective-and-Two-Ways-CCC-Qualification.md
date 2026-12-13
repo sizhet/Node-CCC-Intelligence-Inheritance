@@ -272,7 +272,7 @@ The proposed fixture set contains 30–60 synthetic assets, at least two registe
 
 ## 17. Integration and open residuals
 
-SPEC-008 consumes qualification residuals and cost estimates for MTE-governed selection. SPEC-009 extends evidence accounting and anti-jamming controls. SPEC-010 and SPEC-011 use scoped qualification for GIC segments and support acquisition. SPEC-012 exposes the same contract to LLM–NCII hybrid calls. These links describe planned interfaces; compatibility with the final repository and existing SI implementations requires review.
+SPEC-008 consumes qualification residuals and cost estimates for MTE-governed selection. SPEC-009 extends evidence accounting and anti-jamming controls. SPEC-010 and SPEC-011 use scoped qualification for GIC segments and support acquisition. SPEC-012 exposes the same contract to LLM–NCII hybrid calls. These links describe interfaces; compatibility with the final repository and existing SI implementations requires review.
 
 Open research questions include the appropriate granularity of qualification, efficient cross-perspective conflict localization, calibration of evidence requirements by use, and when active support acquisition outperforms deferral. The registry and decision policy should evolve through controlled experiments, not self-certification.
 
@@ -282,6 +282,6 @@ A perspective is a way to discover and test intelligence, not a license to decla
 
 Contributors are invited to supply small examples in which a forward inference succeeds while a backward inference fails, or two perspectives agree for the wrong reason. Such examples are valuable negative intelligence and may improve the qualification method itself.
 
-Related NCII papers: [NCII-009](../papers/NCII-009-Multi-Perspective-SOS-and-Relational-Inheritance.md), [NCII-010](../papers/NCII-010-MTE-Governed-Inheritance-and-Low-Cost-Exclusion.md), and [NCII-013](../papers/NCII-013-Growing-Cantilevers-and-Active-Support-Acquisition.md). Planned next specification: [SPEC-008](SPEC-008-MTE-Selection-and-Low-Cost-Exclusion.md).
+Related NCII papers: [NCII-009](../papers/NCII-009-Multi-Perspective-SOS-and-Relational-Inheritance.md), [NCII-010](../papers/NCII-010-MTE-Governed-Inheritance-and-Low-Cost-Exclusion.md), and [NCII-013](../papers/NCII-013-Growing-Cantilevers-and-Active-Support-Acquisition.md). Next specification: [SPEC-008](SPEC-008-MTE-Selection-and-Low-Cost-Exclusion.md).
 
 **Evidence status:** Candidate engineering design. No empirical performance or implementation conformance is claimed. The canonical SI interfaces must be checked during integration.

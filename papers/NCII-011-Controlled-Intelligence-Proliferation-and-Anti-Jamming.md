@@ -10,7 +10,7 @@ A small piece of intelligence can become useful in many situations. A teacher's 
 
 ![Fig-012 — Controlled Proliferation and Anti-Jamming](../figures/Fig-012-Controlled-Proliferation-and-Anti-Jamming.png)
 
-*Figure 12. Proposed architecture. The illustration is a planned release asset, not evidence of an implemented system.*
+*Figure 12. Proposed architecture. The illustration is a release asset, not evidence of an implemented system.*
 
 ## 1. From a useful trick to a growing intelligence system
 
@@ -132,7 +132,7 @@ New evidence can legitimately enter through observations, independent tests, ind
 
 ## 9. Intelligence Inheritance Edge and provenance
 
-The following illustrative extension of the IIE record complements NCII-006 and the planned SPEC-003 and SPEC-009. It is not a finalized serialization contract.
+The following illustrative extension of the IIE record complements NCII-006 and SPEC-003 and SPEC-009. It is not a finalized serialization contract.
 
 ```yaml
 edge_id: IIE-011-demo-001
@@ -307,7 +307,7 @@ The proposal intersects with established work on truth maintenance, resource-bou
 
 These bibliographic pointers have not been independently checked for this draft; a systematic related-work and novelty review remains open.
 
-Repository interfaces (planned where not yet generated):
+Repository interfaces:
 
 - [NCII-010 — MTE governance](NCII-010-MTE-Governed-Inheritance-and-Low-Cost-Exclusion.md)
 - [NCII-012 — Gaps cantilever engineering](NCII-012-Weak-Evidence-Inheritance-and-Gaps-Cantilever-Engineering.md)

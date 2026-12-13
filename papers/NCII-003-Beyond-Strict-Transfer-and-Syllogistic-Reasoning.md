@@ -316,7 +316,7 @@ We need not wait for a complete intelligence asset before beginning to explore a
 - Reiter, R. (1980). A logic for default reasoning. *Artificial Intelligence*, 13(1–2), 81–132.
 - Pan, S. J., & Yang, Q. (2010). A survey on transfer learning. *IEEE Transactions on Knowledge and Data Engineering*, 22(10), 1345–1359.
 
-**Companion assets (planned for v0.1.0):**
+**Companion assets for v0.1.0:**
 
 - [NCII-001 — Overview](NCII-001-Node-CCC-Intelligence-Inheritance-Overview.md)
 - [NCII-002 — Everyday Intelligence and the Small-Change Hypothesis](NCII-002-Everyday-Intelligence-and-the-Small-Change-Hypothesis.md)

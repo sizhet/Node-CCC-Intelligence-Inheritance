@@ -316,4 +316,4 @@ A successful GIC implementation would turn at least some previously opportunisti
 - [EX-009 — Growing Intelligence Cantilever Lab](../examples/EX-009-Growing-Intelligence-Cantilever-Lab.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Release note: Companion assets and figure references follow the planned v0.1.0 repository structure and may not yet exist during staged generation.*
+*Release note: Companion assets and figure references follow the v0.1.0 repository structure and may not yet exist during staged generation.*

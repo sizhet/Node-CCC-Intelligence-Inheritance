@@ -279,4 +279,4 @@ The central proposition of this paper is that intelligence may travel not only t
 - [EX-005 — Subject-Behavior and Two-Ways Investigation Lab](../examples/EX-005-Subject-Behavior-and-Two-Ways-Investigation-Lab.md)
 - [EXT-005 — Recursive Node, Link and Path Intelligence Inheritance](../extensions/EXT-005-Recursive-Node-Link-and-Path-Intelligence-Inheritance.md)
 
-*Repository links and Figure 9 refer to planned v0.1.0 assets and may remain unresolved until the release is assembled.*
+*Repository links and Figure 9 refer to v0.1.0 assets and may remain unresolved until the release is assembled.*

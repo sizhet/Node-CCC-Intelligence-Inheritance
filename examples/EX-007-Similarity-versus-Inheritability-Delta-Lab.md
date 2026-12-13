@@ -277,6 +277,6 @@ A qualitative observation is welcome, but should be labeled anecdotal unless ind
 
 Similarity opens a discovery route. Directed inheritability assessment identifies a candidate fragment and its conditions. MTE governs selection, and target evidence determines qualification. Keeping these decisions separate may allow useful intelligence to travel across distant domains without flooding the learning system with attractive but unsuitable analogies.
 
-Related assets: NCII-005, NCII-006, NCII-010, NCII-011; SPEC-002, SPEC-003, SPEC-004, SPEC-007, SPEC-008 and SPEC-009; EX-003, EX-006 and EX-008. These references denote planned repository assets and do not imply that their implementations have been validated.
+Related assets: NCII-005, NCII-006, NCII-010, NCII-011; SPEC-002, SPEC-003, SPEC-004, SPEC-007, SPEC-008 and SPEC-009; EX-003, EX-006 and EX-008. 
 
 > Similarity may tell us where to look; inheritability asks what can travel, and qualification determines what deserves to stay.

@@ -261,4 +261,4 @@ The central research proposition is that differential trees can do more than sto
 - [EX-004 — Upstream and Downstream Differential Tree Lab](../examples/EX-004-Upstream-and-Downstream-Differential-Tree-Lab.md)
 - [NCII-012 — Weak Evidence Inheritance and Gaps Cantilever Engineering](NCII-012-Weak-Evidence-Inheritance-and-Gaps-Cantilever-Engineering.md)
 
-*Research status: conceptual framework and proposed engineering design. Figure and companion assets are planned for the repository release. Implementation, calibration, empirical validation, and systematic literature review remain future work.*
+*Research status: conceptual framework and proposed engineering design. Figure and companion assets are for the repository release. Implementation, calibration, empirical validation, and systematic literature review remain future work.*

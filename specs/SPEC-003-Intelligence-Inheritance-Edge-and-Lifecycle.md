@@ -326,7 +326,7 @@ Suggested MVP fixture: 30–60 assets, 40–100 edge proposals, deliberately dup
 
 Open questions include semantic duplicate detection, scalable dependency tracing, calibrated confidence, cross-plane mapping compatibility, partial invalidation granularity and the economics of requalification. Distributed implementations also need access-control propagation, conflict resolution and retention policies. The MVP SHOULD prioritize a single transactional store and explicit deterministic transitions before introducing distributed scheduling.
 
-Related planned specifications: SPEC-001 (assets), SPEC-002 (scoring), SPEC-004 (masks and transformations), SPEC-005–007 (organization and qualification), SPEC-008–009 (MTE and anti-jamming), SPEC-010–011 (cantilevers), SPEC-012 (hybrid API). These references identify repository design dependencies; they do not assert that the corresponding implementation exists.
+Related specifications: SPEC-001 (assets), SPEC-002 (scoring), SPEC-004 (masks and transformations), SPEC-005–007 (organization and qualification), SPEC-008–009 (MTE and anti-jamming), SPEC-010–011 (cantilevers), SPEC-012 (hybrid API). These references identify repository design dependencies; they do not assert that the corresponding implementation exists.
 
 ## 18. Design principle
 

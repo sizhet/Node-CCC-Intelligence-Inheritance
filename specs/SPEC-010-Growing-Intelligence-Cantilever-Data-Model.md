@@ -275,4 +275,4 @@ The engineering objective is not to maximize the length of a cantilever. It is t
 - [SPEC-011 — Cantilever Extension and Active Support Algorithms](SPEC-011-Cantilever-Extension-and-Active-Support-Algorithms.md)
 - [EX-009 — Growing Intelligence Cantilever Lab](../examples/EX-009-Growing-Intelligence-Cantilever-Lab.md)
 
-*Repository-relative references follow the planned v0.1.0 structure; linked assets may be pending generation.*
+*Repository-relative references follow the v0.1.0 structure; linked assets may be pending generation.*

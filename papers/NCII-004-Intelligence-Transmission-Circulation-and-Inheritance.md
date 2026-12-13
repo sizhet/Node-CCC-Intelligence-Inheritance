@@ -309,4 +309,3 @@ The value of circulating intelligence lies not only in how far it travels, but i
 - [EXT-007 — Collective Intelligence Circulation](../extensions/EXT-007-Collective-Intelligence-Circulation-and-AI-Mediated-Relay.md)
 - [Research hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
-*Forward references and Figure 004 are planned repository assets. This release-stage manuscript specifies candidate mechanisms and experiments, not completed implementations or validated findings.*

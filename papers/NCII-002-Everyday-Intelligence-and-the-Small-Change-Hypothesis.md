@@ -11,7 +11,7 @@ When people encounter unfamiliar problems, they rarely begin with nothing. They 
 
 ![Fig-002 — Everyday intelligence and the Small-Change Hypothesis](../figures/Fig-002-Everyday-Intelligence-and-Small-Change-Hypothesis.png)
 
-*Figure 2. Proposed conceptual illustration: small intelligence assets circulate, undergo selective inheritance and qualification, and may contribute to larger methods. Figure planned for this release.*
+*Figure 2. Proposed conceptual illustration: small intelligence assets circulate, undergo selective inheritance and qualification, and may contribute to larger methods. Figure for this release.*
 
 ## 1. Start with something familiar
 
@@ -210,7 +210,7 @@ This is a conceptual Growing Intelligence Cantilever (GIC):
 
 A chain of weak analogies does not become strong merely by growing longer. Active support acquisition seeks independent observations, alternative Perspectives, or controlled experiments. Path-level distortion and cumulative assumptions must be tracked. A failed extension can itself become negative intelligence for future attempts.
 
-This is a proposed engineering mechanism for Gap exploration, not a guarantee that every Gap is bridgeable. See NCII-012 and NCII-013 for the planned detailed treatment.
+This is a proposed engineering mechanism for Gap exploration, not a guarantee that every Gap is bridgeable. See NCII-012 and NCII-013 for the detailed treatment.
 
 ## 11. LLMs and the everyday intelligence opportunity
 
@@ -327,4 +327,3 @@ The central invitation is simple: look again at the small things we learn from o
 - [SPEC-001 — Inheritable Intelligence Assets](../specs/SPEC-001-Node-CCC-Inheritable-Intelligence-Assets.md)
 - [Inheritance Primitives Registry](../research/INHERITANCE-PRIMITIVES-REGISTRY.md)
 
-Links to companion assets are planned repository-relative references and may not resolve until those assets are generated.

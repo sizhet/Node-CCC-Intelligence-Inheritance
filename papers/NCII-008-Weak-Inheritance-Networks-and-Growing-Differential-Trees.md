@@ -298,4 +298,4 @@ The central proposition of this paper is that organization need not always prece
 - [EX-006 — Weak Evidence Network to Differential Tree Lab](../examples/EX-006-Weak-Evidence-Network-to-Differential-Tree-Lab.md)
 - [Research — Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
-*Release status: conceptual research and proposed engineering design. Forward references and the figure are planned repository assets; their presence in this document does not imply implementation or validation.*
+*Release status: conceptual research and proposed engineering design. Forward references and the figure are repository assets; their presence in this document does not imply implementation or validation.*
