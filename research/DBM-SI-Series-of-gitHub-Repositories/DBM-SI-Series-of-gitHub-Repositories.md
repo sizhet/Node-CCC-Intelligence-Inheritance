@@ -409,8 +409,12 @@
     From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution. \
     Repository: https://github.com/sizhet/Evolutionary-Freedom-of-Intelligence     
     
-112.Beyond-LLM: General Structure Transformer Folding and Intelligence (GSTFI) - \
+112. Beyond-LLM: General Structure Transformer Folding and Intelligence (GSTFI) - \
     From General Structural Attention and Intelligence Folding to Growing Method Families, Neural Mountain-Echo Computation, and Stable Adaptive Intelligence. \
     Repository: https://github.com/sizhet/General-Structure-Transformer-Folding-and-Intelligence
     
-        
+113. Structural Intelligence: Comparative Advantages and Research Outlook (SI-CARO) - \
+    From Structural Computing to Growing, Collective, and Evolutionary Intelligence. \
+    Repository: https://github.com/sizhet/Structural-Intelligence-Comparative-Advantages-and-Research-Outlook
+    
+            
