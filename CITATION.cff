@@ -7,7 +7,7 @@ authors:
     given-names: Sizhe
 version: "0.1.0"
 license: Apache-2.0
-date-released: '2026-12-12'
+date-released: '2026-12-16'
 repository-code: "https://github.com/sizhet/Node-CCC-Intelligence-Inheritance"
 abstract: >-
   NCII proposes a structural intelligence framework for discovering, representing,
