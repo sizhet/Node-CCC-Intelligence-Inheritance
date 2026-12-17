@@ -26,4 +26,6 @@ The value of intelligence lies not only in what it knows, but also in what other
 Research repository:
 https://github.com/sizhet/Node-CCC-Intelligence-Inheritance
 
+DOI: 10.5281/zenodo.25315246
+
 Keywords: Structural Intelligence; Node CCC Intelligence Inheritance; Weak-Evidence Reasoning; Small-Change Intelligence; Partial Intelligence Inheritance; Directional Inheritability; Differential Trees; Growing Intelligence Cantilevers; Active Support Acquisition; Controlled Intelligence Proliferation; Method Learning; Large Language Models; Collective Learning.
