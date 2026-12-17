@@ -16,9 +16,13 @@ This file records significant changes to the research framework, computational s
 
 ## [0.1.0] — Initial research edition (December 2026)
 
-**Release status:** Prepared for initial research release; publication date and DOI to be confirmed upon archival publication.
+**Release status:** Initial research release.
 
 **Evidence status:** Research propositions, candidate computational designs, analytical relations under stated assumptions, and synthetic reference examples. No completed system-wide empirical validation is claimed.
+
+**Release date:** 2026-12-16
+
+**DOI:** to be added when available.
 
 ### Added — Research foundations
 
