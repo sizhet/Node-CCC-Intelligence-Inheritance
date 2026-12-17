@@ -214,6 +214,8 @@ Engineers can contribute executable fixtures, researchers can propose competing 
 
 Use [CITATION.cff](CITATION.cff) for citation metadata and [CHANGELOG](CHANGELOG.md) for version history. Consult [LICENSE](LICENSE) for the actual reuse terms. A DOI should be added only after the archive identifier is issued. The intended repository name is `Node-CCC-Intelligence-Inheritance`.
 
+DOI: 10.5281/zenodo.25315246
+
 ---
 
 ## DBM-SI Series Navigation

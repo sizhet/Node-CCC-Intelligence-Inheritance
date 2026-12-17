@@ -37,6 +37,4 @@ keywords:
   - method learning
   - large language models
   - collective learning
-# Add date-released and doi after the actual release and DOI registration.
-# Confirm repository URL, author metadata, and license before publication.
-# Add license only after confirming the SPDX identifier of the repository LICENSE.
+doi: 10.5281/zenodo.25315246

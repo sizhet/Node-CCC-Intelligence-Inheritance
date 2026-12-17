@@ -22,7 +22,7 @@ This file records significant changes to the research framework, computational s
 
 **Release date:** 2026-12-16
 
-**DOI:** to be added when available.
+**DOI:** 10.5281/zenodo.25315246
 
 ### Added — Research foundations
 
